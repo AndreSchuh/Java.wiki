@@ -1,8 +1,9 @@
 # Exemplo de conflito com Github
 
-![image](https://github.com/AndreSchuh/java-test/assets/29099986/83a6a4bc-51b8-4692-a1ea-ed77ab729e3c)
+![image](https://github.com/AndreSchuh/java-test/assets/29099986/1893d41e-d96a-437e-91cc-4ed2b58f99c9)
 
-### Como resolver?
+
+## Como resolver?
 
  - Quando ocorrer erro ao realizar o Pull Request para a branch, significa que na branch remota existem novos commits que não estão na sua branch local.
  - Para resolver é necessário atualizar as branchs locais com a versão remota.
