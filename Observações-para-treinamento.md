@@ -1,4 +1,5 @@
-# Exemplo de conflito com Github
+
+# Exemplo de conflito no Git
 
 ![image](https://github.com/AndreSchuh/java-test/assets/29099986/1893d41e-d96a-437e-91cc-4ed2b58f99c9)
 
