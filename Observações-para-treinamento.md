@@ -12,3 +12,18 @@
  - Depois dos conflitos resolvidos, realizar novo Push, enviando as alterações locais para o repo remoto.
  - Por último o Pull Request aberto deve ter sido resolvido.
    
+
+# Gerar artefato Jar
+
+- É comum em projetos de estudos existir várias classes Main. 
+- Para gerar um artefato `jar` que possa ser enviado e executado em qualquer máquina, é necessário definir um `manifest`.
+- Em projetos que utilizam o gestor de dependências `gradle`, deve ser incluído o manifest dentro do arquivo `build.gradle`, conforme abaixo:
+```
+jar {
+    manifest {
+        attributes(
+            'Main-Class': 'br.andre.estudos.strings.StringsMain'
+        )
+    }
+}
+```
